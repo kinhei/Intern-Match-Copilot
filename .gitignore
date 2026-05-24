@@ -1,0 +1,16 @@
+.env
+.streamlit/secrets.toml
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+.coverage
+htmlcov/
+*.log
+chroma_db/
+data/raw/
+data/raw/streamlit_uploads/
+docs/superpowers/
+docs/next-upgrade-multi-agent-auditor.md
+.worktrees/

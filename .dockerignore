@@ -1,0 +1,13 @@
+.env
+.streamlit/secrets.toml
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+.git/
+chroma_db/
+data/raw/
+docs/superpowers/
+docs/next-upgrade-multi-agent-auditor.md
+tests/__pycache__/
