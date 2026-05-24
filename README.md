@@ -6,11 +6,17 @@ The project is designed as an AI engineering portfolio piece: it focuses on retr
 
 ## Demo
 
-Add screenshots or a short GIF here after running the app:
+### Web Overview And Match Results
 
-| Upload and Index | Match Analysis | Evidence Trace |
-| --- | --- | --- |
-| _Screenshot placeholder_ | _Screenshot placeholder_ | _Screenshot placeholder_ |
+The Streamlit interface lets users upload candidate materials and internship descriptions, build a document index, rank roles, and inspect the evidence audit for the generated recommendation.
+
+![Intern Match Copilot web overview and match results](docs/assets/demo-overview-results.png)
+
+### Agent Workflow Trace
+
+The agent trace exposes the supervised LangGraph route, including candidate retrieval, job requirement retrieval, role ranking, match analysis, evidence auditing, action generation, and response formatting.
+
+![Intern Match Copilot agent workflow trace](docs/assets/demo-agent-workflow.png)
 
 ## Highlights
 
@@ -125,6 +131,5 @@ This repository intentionally excludes local raw documents, uploaded files, secr
 ## Roadmap
 
 - Add a repeatable evaluation harness for retrieval recall, grounded-claim precision, ranking quality, and latency.
-- Add a demo GIF and screenshots to the README.
 - Add CI for tests and linting.
 - Add richer requirement extraction and scoring rubrics for internship descriptions.
